@@ -1,4 +1,4 @@
-# Gards Creative - Cinematic Minimal Agency Website
+# Gards Creative
 
 Website company profile dan portfolio untuk **Gards Creative** yang dirancang dengan estetika *cinematic minimal*, typography editorial, serta interaksi scroll yang sangat smooth.
 

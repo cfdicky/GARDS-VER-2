@@ -39,7 +39,7 @@ export default function App() {
   return (
     <HelmetProvider>
       <Helmet>
-        <title>Gards Creative | Cinematic Minimal Agency</title>
+        <title>Gards Creative</title>
         <meta name="description" content="Crafting the Future of Your Brand. Premium Editorial Agency & Portfolio Studio." />
       </Helmet>
 
