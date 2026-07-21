@@ -5,17 +5,17 @@ export const portfolioData = [
     category: "Photography",
     year: "2026",
     date: "17 Juli 2026",
-    image: "/images/DSC00015.png",
+    image: "/images/DSC00015.jpg",
     aspect: "square",
     client: "Naya",
     description: "Sebuah sesi foto potret personal bertajuk 'Naya Photo Session' yang memadukan keintiman ekspresi alami dengan estetika editorial modern bernuansa hangat. Mengusung konsep visual yang dinamis, sesi ini mengeksplorasi pencahayaan natural yang lembut, rona warna yang sinematik, serta susunan gambar artistik yang membingkai kepribadian autentik Naya dalam setiap potret.",
     filter: "sepia-[12%] saturate-[120%] contrast-[108%] brightness-[102%]",
     gallery: [
-      "/images/DSC00015.png",
+      "/images/DSC00015.jpg",
       "/images/DSC00054.jpg",
       "/images/DSC00115.jpg",
       "/images/DSC00179.jpg",
-      "/images/DSC00336.png"
+      "/images/DSC00336.jpg"
     ]
   },
   {
